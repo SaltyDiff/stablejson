@@ -155,8 +155,9 @@ Depth limit:
 - This is **not** [RFC 8785](https://www.rfc-editor.org/rfc/rfc8785) JSON
   Canonicalization Scheme (JCS), and it does not claim JCS or RFC 8785
   compatibility
-- Floats are intentionally unsupported; do not use this library for numeric
-  payloads that require floating-point JSON
+- Floats are intentionally unsupported to keep this package's determinism
+  contract narrow and exact. That is a product boundary, not a claim that
+  floating-point JSON can never be serialized deterministically.
 
 ## Development
 
