@@ -23,7 +23,7 @@ def test_public_exports_only() -> None:
         "__version__",
         "canonicalize",
     }
-    assert __version__ == "0.1.0"
+    assert __version__ == "0.1.1"
     assert not hasattr(stablejson, "PRODUCT_FAMILY")
     assert not hasattr(stablejson, "CAPABILITY_ID")
     assert not hasattr(stablejson, "CAPABILITY_VERSION")

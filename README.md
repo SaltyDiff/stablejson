@@ -18,7 +18,10 @@ Requires Python 3.12+.
 pip install stablejson
 ```
 
-Until the package is published, install from a local checkout:
+Releases are published from GitHub to PyPI using Trusted Publishing. No PyPI
+API token is stored in this repository.
+
+For local development from a checkout:
 
 ```bash
 pip install .
